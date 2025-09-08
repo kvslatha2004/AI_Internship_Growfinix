@@ -1,0 +1,151 @@
+user_id,app,minutes,liked_category,rating,destination_history
+U001,Google Maps,35,news,3.69,office
+U001,YouTube,31,music,4.61,office
+U001,Voice Assistant,30,tech,3.89,home
+U002,Google Maps,30,education,2.27,gym
+U002,YouTube,18,education,3.71,friends
+U002,Voice Assistant,17,news,4.28,gym
+U003,Google Maps,34,music,4.47,home
+U003,YouTube,18,sports,3.57,store
+U003,Voice Assistant,18,education,3.8,store
+U004,Google Maps,30,music,2.23,office
+U004,YouTube,30,music,4.51,store
+U004,Voice Assistant,24,education,3.56,college
+U005,Google Maps,34,education,3.87,college
+U005,YouTube,37,movies,4.51,college
+U005,Voice Assistant,30,movies,4.28,store
+U006,Google Maps,19,education,3.65,gym
+U006,YouTube,8,education,4.31,friends
+U006,Voice Assistant,35,education,4.39,gym
+U007,Google Maps,2,music,4.46,home
+U007,YouTube,28,education,2.21,college
+U007,Voice Assistant,9,news,3.95,gym
+U008,Google Maps,35,movies,4.73,store
+U008,YouTube,45,music,3.63,home
+U008,Voice Assistant,16,sports,3.54,store
+U009,Google Maps,10,sports,2.98,friends
+U009,YouTube,20,tech,3.57,friends
+U009,Voice Assistant,31,music,2.63,office
+U010,Google Maps,6,music,3.78,home
+U010,YouTube,25,education,4.08,home
+U010,Voice Assistant,18,tech,3.46,store
+U011,Google Maps,23,movies,3.25,college
+U011,YouTube,56,music,4.91,home
+U011,Voice Assistant,27,movies,2.84,store
+U012,Google Maps,8,music,3.85,home
+U012,YouTube,34,news,1.82,home
+U012,Voice Assistant,21,movies,4.24,home
+U013,Google Maps,28,news,3.68,home
+U013,YouTube,29,movies,4.29,gym
+U013,Voice Assistant,51,movies,4.48,friends
+U014,Google Maps,67,tech,3.01,office
+U014,YouTube,12,news,4.39,home
+U014,Voice Assistant,13,music,4.87,gym
+U015,Google Maps,16,news,3.6,friends
+U015,YouTube,16,tech,4.5,gym
+U015,Voice Assistant,22,education,4.89,home
+U016,Google Maps,50,movies,2.94,store
+U016,YouTube,35,education,4.06,college
+U016,Voice Assistant,35,sports,3.44,college
+U017,Google Maps,41,education,1.95,office
+U017,YouTube,22,news,3.09,friends
+U017,Voice Assistant,29,education,2.98,home
+U018,Google Maps,11,movies,2.36,office
+U018,YouTube,35,movies,3.82,home
+U018,Voice Assistant,43,music,3.67,friends
+U019,Google Maps,16,education,3.18,friends
+U019,YouTube,22,music,3.47,office
+U019,Voice Assistant,37,education,3.85,college
+U020,Google Maps,12,tech,4.77,store
+U020,YouTube,24,news,3.71,gym
+U020,Voice Assistant,19,music,4.2,college
+U021,Google Maps,43,tech,2.56,friends
+U021,YouTube,21,news,4.1,friends
+U021,Voice Assistant,63,music,2.85,friends
+U022,Google Maps,30,music,4.16,store
+U022,YouTube,41,movies,3.36,friends
+U022,Voice Assistant,48,education,5.0,office
+U023,Google Maps,54,music,3.8,college
+U023,YouTube,41,news,4.08,store
+U023,Voice Assistant,44,education,3.31,gym
+U024,Google Maps,78,news,4.2,gym
+U024,YouTube,48,music,4.02,home
+U024,Voice Assistant,17,education,2.9,gym
+U025,Google Maps,53,music,4.56,college
+U025,YouTube,58,sports,3.84,college
+U025,Voice Assistant,35,movies,3.78,office
+U026,Google Maps,28,news,3.94,store
+U026,YouTube,48,movies,3.47,home
+U026,Voice Assistant,31,sports,2.56,gym
+U027,Google Maps,15,music,4.06,store
+U027,YouTube,24,news,2.37,home
+U027,Voice Assistant,20,education,5.0,store
+U028,Google Maps,33,movies,3.84,friends
+U028,YouTube,27,music,4.25,college
+U028,Voice Assistant,43,education,4.65,friends
+U029,Google Maps,30,tech,3.23,college
+U029,YouTube,23,movies,3.17,friends
+U029,Voice Assistant,11,music,3.25,store
+U030,Google Maps,25,movies,4.47,store
+U030,YouTube,49,education,4.35,friends
+U030,Voice Assistant,20,movies,3.84,college
+U031,Google Maps,33,tech,3.67,gym
+U031,YouTube,31,sports,4.96,home
+U031,Voice Assistant,45,news,3.71,store
+U032,Google Maps,45,music,2.83,store
+U032,YouTube,61,music,4.07,home
+U032,Voice Assistant,70,news,3.28,gym
+U033,Google Maps,20,tech,4.39,office
+U033,YouTube,58,movies,2.81,home
+U033,Voice Assistant,29,sports,3.31,gym
+U034,Google Maps,57,movies,1.84,home
+U034,YouTube,14,music,4.07,college
+U034,Voice Assistant,59,movies,4.05,home
+U035,Google Maps,16,education,3.28,store
+U035,YouTube,40,education,2.9,office
+U035,Voice Assistant,22,movies,4.13,college
+U036,Google Maps,55,movies,3.45,store
+U036,YouTube,21,news,4.46,gym
+U036,Voice Assistant,76,education,5.0,store
+U037,Google Maps,27,sports,4.57,office
+U037,YouTube,38,sports,3.57,office
+U037,Voice Assistant,7,education,4.1,gym
+U038,Google Maps,9,music,4.09,store
+U038,YouTube,14,movies,5.0,office
+U038,Voice Assistant,21,education,3.4,office
+U039,Google Maps,47,music,3.71,office
+U039,YouTube,13,music,2.83,office
+U039,Voice Assistant,11,news,4.48,home
+U040,Google Maps,17,tech,4.44,friends
+U040,YouTube,27,education,5.0,friends
+U040,Voice Assistant,22,music,4.49,gym
+U041,Google Maps,35,music,5.0,home
+U041,YouTube,3,music,4.75,friends
+U041,Voice Assistant,30,music,3.97,store
+U042,Google Maps,44,news,5.0,friends
+U042,YouTube,17,movies,2.97,home
+U042,Voice Assistant,23,movies,2.67,gym
+U043,Google Maps,37,news,3.51,friends
+U043,YouTube,22,sports,4.44,friends
+U043,Voice Assistant,29,sports,4.45,office
+U044,Google Maps,37,news,4.55,friends
+U044,YouTube,16,movies,4.31,store
+U044,Voice Assistant,15,news,4.31,gym
+U045,Google Maps,7,education,2.42,office
+U045,YouTube,52,sports,4.3,store
+U045,Voice Assistant,13,news,4.22,friends
+U046,Google Maps,57,education,3.94,store
+U046,YouTube,28,tech,4.26,college
+U046,Voice Assistant,35,music,4.12,gym
+U047,Google Maps,20,tech,4.46,office
+U047,YouTube,7,sports,3.26,friends
+U047,Voice Assistant,4,sports,2.31,office
+U048,Google Maps,46,tech,3.09,friends
+U048,YouTube,31,movies,3.09,college
+U048,Voice Assistant,35,movies,4.46,gym
+U049,Google Maps,46,music,5.0,gym
+U049,YouTube,33,music,2.0,college
+U049,Voice Assistant,39,education,3.44,store
+U050,Google Maps,33,movies,4.91,store
+U050,YouTube,46,news,2.86,office
+U050,Voice Assistant,17,music,3.94,home
